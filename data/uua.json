@@ -1,8 +1,20 @@
 {
   "source": "UUA",
   "sourceUrl": "https://uua.is/feed/",
-  "fetchedAt": "2026-11-27T17:42:42.668Z",
+  "fetchedAt": "2026-11-30T20:36:57.359Z",
   "items": [
+    {
+      "id": "https://uua.is/urleits/uua2611015-krikakot/",
+      "caseNumber": "UUA2611015",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-11-30T18:00:58.000Z",
+      "title": "UUA2611015 Krikakot",
+      "summary": "Mál nr. UUA2611015, kæra á ákvörðun byggingarfulltrúa Rangárþings ytra frá 21. október 2026 um að samþykkja byggingaráform fyrir fjarskiptamastur á lóðinni Krikakot.",
+      "tags": "umhverfisréttur úrskurður deiliskipulag grenndarkynning mannvirki stöðvun framkvæmda kæruheimild",
+      "url": "https://uua.is/urleits/uua2611015-krikakot/"
+    },
     {
       "id": "https://uua.is/urleits/uua2611019-reykjalundur/",
       "caseNumber": "UUA2611019",
@@ -1178,18 +1190,6 @@
       "summary": "mál nr. UUA2603004, kæra á ákvörðun bæjarstjórnar Garðabæjar um að samþykkja deiliskipulag Vetrarmýrar og Smalaholts.",
       "tags": "umhverfisréttur úrskurður deiliskipulag aðalskipulag mat á umhverfisáhrifum landnotkun skipulagsmál mengunarvarnir kæruheimild",
       "url": "https://uua.is/urleits/uua2603004-vetrarmyri-og-smalaholt-2/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2601003-oryggisstjornunarkerfi/",
-      "caseNumber": "UUA2601003",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-02T18:00:53.000Z",
-      "title": "UUA2601003 Öryggisstjórnunarkerfi",
-      "summary": "mál nr. UUA2601003, kæra á ákvörðun Húsnæðis- og mannvirkja­stofnunar frá 5. desember 2025 um að neita að viðurkenna öryggisstjórnunarkerfi kæranda fyrir sólarorkuver að Silfratjörn í Reykjavík.",
-      "tags": "umhverfisréttur úrskurður mannvirki starfsleyfi orkumál kæruheimild",
-      "url": "https://uua.is/urleits/uua2601003-oryggisstjornunarkerfi/"
     }
   ]
 }
