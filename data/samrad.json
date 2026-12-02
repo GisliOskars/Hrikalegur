@@ -1,8 +1,25 @@
 {
   "source": "Samráðsgátt",
   "sourceUrl": "https://island.is/samradsgatt/api/rss",
-  "fetchedAt": "2026-11-26T17:57:32.884Z",
+  "fetchedAt": "2026-12-02T05:10:13.255Z",
   "items": [
+    {
+      "id": "https://island.is/samradsgatt/mal/4394",
+      "caseNumber": "247/2026",
+      "category": "samrad",
+      "type": "Til samráðs",
+      "source": "Samráðsgátt",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "deadline": "2026-12-15T23:59:59.000Z",
+      "title": "Drög að frumvarpi um orkunýtni",
+      "summary": "Umhverfis-, orku- og loftslagsráðuneytið kynnir til samráðs drög að frumvarpi til laga um orkunýtni til innleiðingar EES-gerða á sviði orkunýtni.",
+      "tags": "orkumál loftslagsmál orkumál",
+      "url": "https://island.is/samradsgatt/mal/4394",
+      "relevant": true,
+      "status": "Til umsagnar",
+      "institution": "Umhverfis-, orku- og loftslagsráðuneytið",
+      "policyArea": "Orkumál"
+    },
     {
       "id": "https://island.is/samradsgatt/mal/4388",
       "caseNumber": "241/2026",

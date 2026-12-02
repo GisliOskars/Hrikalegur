@@ -1,8 +1,32 @@
 {
   "source": "UUA",
   "sourceUrl": "https://uua.is/feed/",
-  "fetchedAt": "2026-11-30T20:36:57.359Z",
+  "fetchedAt": "2026-12-02T05:10:09.980Z",
   "items": [
+    {
+      "id": "https://uua.is/urleits/uua2606014-skograekt/",
+      "caseNumber": "UUA2606014",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-12-01T18:00:08.000Z",
+      "title": "UUA2606014 Skógrækt",
+      "summary": "mál nr. UUA2606014, kæra á ákvörðun Húsnæðis-, mannvirkja- og skipulagsstofnunar frá 15. maí 2026 um að skógrækt á 92,1 ha svæði í landi Fagraness í Öxnadal skuli ekki háð umhverfismati.",
+      "tags": "umhverfisréttur úrskurður framkvæmdaleyfi aðalskipulag náttúruvernd mat á umhverfisáhrifum líffræðileg fjölbreytni landnotkun skógrækt mannvirki skipulagsmál vatnsvernd veiðar kæruheimild",
+      "url": "https://uua.is/urleits/uua2606014-skograekt/"
+    },
+    {
+      "id": "https://uua.is/urleits/uua2609026-vindorkuver-ad-hrodnyjarstodum/",
+      "caseNumber": "UUA2609026",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-12-01T18:00:05.000Z",
+      "title": "UUA2609026 Vindorkuver",
+      "summary": "Mál nr. UUA2609026, kæra vegna óhæfilegs dráttar Umhverfis- og orkustofnunar á afgreiðslu umsóknar Storm Orku ehf. um virkjunarleyfi fyrir Storm I vindorkuver að Hróðnýjarstöðum í Dalabyggð.",
+      "tags": "umhverfisréttur úrskurður orkumál málshraði kæruheimild",
+      "url": "https://uua.is/urleits/uua2609026-vindorkuver-ad-hrodnyjarstodum/"
+    },
     {
       "id": "https://uua.is/urleits/uua2611015-krikakot/",
       "caseNumber": "UUA2611015",
@@ -1166,30 +1190,6 @@
       "summary": "Mál nr. UUA2605003, kæra á ákvörðun bæjarstjórnar Hafnarfjarðarkaupstaðar frá 6. maí 2026 um að samþykkja breytingu á deiliskipulagi Suðurhafnar.",
       "tags": "umhverfisréttur úrskurður framkvæmdaleyfi deiliskipulag aðalskipulag mannvirki stöðvun framkvæmda frestun réttaráhrifa",
       "url": "https://uua.is/urleits/11203/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2602015-hjardarhagi-2/",
-      "caseNumber": "UUA2602015",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-03T18:00:42.000Z",
-      "title": "UUA2602015 Hjarðarhagi",
-      "summary": "mál nr. UUA2602015, kæra á ákvörðun byggingarfulltrúans í Reykjavík frá 8. október 2024 um að samþykkja byggingarheimild fyrir breyttri notkun og útliti bílskúrs á lóð fjölbýlishúss nr. 13 við Hjarðarhaga.",
-      "tags": "umhverfisréttur úrskurður byggingarleyfi deiliskipulag aðalskipulag landnotkun mannvirki stöðvun framkvæmda kæruheimild",
-      "url": "https://uua.is/urleits/uua2602015-hjardarhagi-2/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2603004-vetrarmyri-og-smalaholt-2/",
-      "caseNumber": "UUA2603004",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-03T18:00:35.000Z",
-      "title": "UUA2603004 Vetrarmýri og Smalaholt",
-      "summary": "mál nr. UUA2603004, kæra á ákvörðun bæjarstjórnar Garðabæjar um að samþykkja deiliskipulag Vetrarmýrar og Smalaholts.",
-      "tags": "umhverfisréttur úrskurður deiliskipulag aðalskipulag mat á umhverfisáhrifum landnotkun skipulagsmál mengunarvarnir kæruheimild",
-      "url": "https://uua.is/urleits/uua2603004-vetrarmyri-og-smalaholt-2/"
     }
   ]
 }
