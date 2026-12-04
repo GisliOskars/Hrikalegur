@@ -1,8 +1,25 @@
 {
   "source": "Samráðsgátt",
   "sourceUrl": "https://island.is/samradsgatt/api/rss",
-  "fetchedAt": "2026-12-02T05:10:13.255Z",
+  "fetchedAt": "2026-12-04T16:30:39.869Z",
   "items": [
+    {
+      "id": "https://island.is/samradsgatt/mal/4403",
+      "caseNumber": "256/2026",
+      "category": "samrad",
+      "type": "Til samráðs",
+      "source": "Samráðsgátt",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "deadline": "2027-01-08T23:59:59.000Z",
+      "title": "Breytingar á lögum um skráningu, merki og mat fasteigna og lögum um tekjustofna sveitarfélaga o.fl. (rýmiseignir og orkumannvirki)",
+      "summary": "Breytingar vegna innleiðingar rýmiseigna og afnáms gildandi undanþágu orkumannvirkja frá fasteignamati.",
+      "tags": "mannvirki orkumál mannvirki orkumál",
+      "url": "https://island.is/samradsgatt/mal/4403",
+      "relevant": true,
+      "status": "Til umsagnar",
+      "institution": "Innviðaráðuneytið",
+      "policyArea": "Sveitarfélög og byggðamál"
+    },
     {
       "id": "https://island.is/samradsgatt/mal/4394",
       "caseNumber": "247/2026",
