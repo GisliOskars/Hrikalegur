@@ -1,8 +1,25 @@
 {
   "source": "Samráðsgátt",
   "sourceUrl": "https://island.is/samradsgatt/api/rss",
-  "fetchedAt": "2026-12-05T16:40:15.002Z",
+  "fetchedAt": "2026-12-09T22:54:04.348Z",
   "items": [
+    {
+      "id": "https://island.is/samradsgatt/mal/4407",
+      "caseNumber": "260/2026",
+      "category": "samrad",
+      "type": "Til samráðs",
+      "source": "Samráðsgátt",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "deadline": "2027-01-05T23:59:59.000Z",
+      "title": "Frumvarp til laga um breytingu á lögum um stjórn fiskveiða, nr. 116/2006 (strandveiðar)",
+      "summary": "Innviðaráðuneytið kynnir til samráðs drög að frumvarpi til laga um breytingu á lögum um stjórn fiskveiða, nr. 116/2006 (strandveiðar). Með frumvarpinu eru lagðar til breytingar á ákvæði laganna um str",
+      "tags": "veiðar veiðar",
+      "url": "https://island.is/samradsgatt/mal/4407",
+      "relevant": true,
+      "status": "Til umsagnar",
+      "institution": "Innviðaráðuneytið",
+      "policyArea": "Sveitarfélög og byggðamál"
+    },
     {
       "id": "https://island.is/samradsgatt/mal/4403",
       "caseNumber": "256/2026",

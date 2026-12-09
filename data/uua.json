@@ -1,8 +1,20 @@
 {
   "source": "UUA",
   "sourceUrl": "https://uua.is/feed/",
-  "fetchedAt": "2026-12-03T09:34:02.234Z",
+  "fetchedAt": "2026-12-09T22:54:00.868Z",
   "items": [
+    {
+      "id": "https://uua.is/urleits/uua2610027-bjarkarstigur/",
+      "caseNumber": "UUA2610027",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-12-09T18:00:10.000Z",
+      "title": "UUA2610027 Bjarkarstígur",
+      "summary": "Mál nr. UUA2610027, kæra á afgreiðslu bæjarlögmanns Akureyrarbæjar frá 28. september 2026 vegna erindis um framkvæmdir á efri hæð fasteignarinnar að Bjarkarstíg 5.",
+      "tags": "umhverfisréttur úrskurður byggingarleyfi mannvirki þvingunarúrræði kæruheimild",
+      "url": "https://uua.is/urleits/uua2610027-bjarkarstigur/"
+    },
     {
       "id": "https://uua.is/urleits/uua2609018-hofdi/",
       "caseNumber": "UUA2609018",
@@ -1178,18 +1190,6 @@
       "summary": "Mál nr. UUA2606005, kæra á ákvörðun bæjarstjórnar Vestmannaeyja frá 25. nóvember 2025 að samþykkja tillögu að deiliskipulagi athafnasvæðis við Ofanleiti og breytingu á deiliskipulagi frístundabyggðar við Ofanleitisveg.",
       "tags": "umhverfisréttur úrskurður deiliskipulag aðalskipulag skipulagsmál",
       "url": "https://uua.is/urleits/uua2606005-ofanleiti/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2602004-heidarbaer/",
-      "caseNumber": "UUA2602004",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-12T18:00:23.000Z",
-      "title": "UUA2602004 Heiðarbær",
-      "summary": "Mál nr. UUA2602004, kæra á ákvörðunum sveitarstjórna Bláskógabyggðar og Grímsnes- og Grafningshrepps frá 20. ágúst 2025 annars vegar og 3. september s.á. hins vegar um að samþykkja tillögu að deiliskipulagi fyrir frístundabyggð í…",
-      "tags": "umhverfisréttur úrskurður deiliskipulag mannvirki",
-      "url": "https://uua.is/urleits/uua2602004-heidarbaer/"
     }
   ]
 }
