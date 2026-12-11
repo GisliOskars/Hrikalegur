@@ -1,8 +1,25 @@
 {
   "source": "Samráðsgátt",
   "sourceUrl": "https://island.is/samradsgatt/api/rss",
-  "fetchedAt": "2026-12-09T22:54:04.348Z",
+  "fetchedAt": "2026-12-11T00:49:45.790Z",
   "items": [
+    {
+      "id": "https://island.is/samradsgatt/mal/4410",
+      "caseNumber": "263/2026",
+      "category": "samrad",
+      "type": "Til samráðs",
+      "source": "Samráðsgátt",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "deadline": "2026-12-20T23:59:59.000Z",
+      "title": "Lög um meðferð einkamála - kæruheimild",
+      "summary": "Áform um nánari afmörkun heimildar til að kæra úrskurði Landsréttar til Hæstaréttar Íslands.",
+      "tags": "kæruheimild kæruheimild",
+      "url": "https://island.is/samradsgatt/mal/4410",
+      "relevant": true,
+      "status": "Til umsagnar",
+      "institution": "Dómsmálaráðuneytið",
+      "policyArea": "Dómstólar"
+    },
     {
       "id": "https://island.is/samradsgatt/mal/4407",
       "caseNumber": "260/2026",
