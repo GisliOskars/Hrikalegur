@@ -1,8 +1,32 @@
 {
   "source": "UUA",
   "sourceUrl": "https://uua.is/feed/",
-  "fetchedAt": "2026-12-09T22:54:00.868Z",
+  "fetchedAt": "2026-12-15T04:12:34.108Z",
   "items": [
+    {
+      "id": "https://uua.is/urleits/uua2609005-gauksstadir-2/",
+      "caseNumber": "UUA2609005",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-12-14T18:00:53.000Z",
+      "title": "UUA2609005 Gauksstaðir",
+      "summary": "mál UUA2609005, kæra á ákvörðun bæjarstjórnar Suðurnesjabæjar frá 3. júní 2026 um að samþykkja tillögu að deiliskipulagi Gauksstaða (L196408).",
+      "tags": "umhverfisréttur úrskurður byggingarleyfi framkvæmdaleyfi deiliskipulag aðalskipulag náttúruvernd mat á umhverfisáhrifum loftslagsmál landnotkun mannvirki skipulagsmál efnistaka haf- og strandsvæði mengunarvarnir fráveita vegagerð málshraði kæruheimild",
+      "url": "https://uua.is/urleits/uua2609005-gauksstadir-2/"
+    },
+    {
+      "id": "https://uua.is/urleits/uua2610021-nokkvavogur/",
+      "caseNumber": "UUA2610021",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-12-14T18:00:43.000Z",
+      "title": "UUA2610021 Nökkvavogur",
+      "summary": "mál nr. UUA2610021, kæra á ákvörðun byggingarfulltrúans í Reykjavík frá 15. september 2026 um að hafna umsókn um byggingarleyfi fyrir skjólvegg á mörkum lóða nr. 22 og 24 við Nökkvavog.",
+      "tags": "umhverfisréttur úrskurður byggingarleyfi framkvæmdaleyfi deiliskipulag aðalskipulag grenndarkynning mannvirki skipulagsmál kæruheimild",
+      "url": "https://uua.is/urleits/uua2610021-nokkvavogur/"
+    },
     {
       "id": "https://uua.is/urleits/uua2610027-bjarkarstigur/",
       "caseNumber": "UUA2610027",
@@ -772,18 +796,6 @@
       "url": "https://uua.is/urleits/11276/"
     },
     {
-      "id": "https://uua.is/urleits/uua2601008-bragagata/",
-      "caseNumber": "UUA2601008",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-09-02T18:00:20.000Z",
-      "title": "UUA2601008 Bragagata",
-      "summary": "mál nr. UUA2601008, kæra á ákvörðun byggingarfulltrúans í Reykjavík frá 2. desember 2025 um að samþykkja umsókn um byggingarleyfi fyrir áðurgerðum breytingum á einbýlishúsi á lóð nr. 26a við Bragagötu.",
-      "tags": "umhverfisréttur úrskurður byggingarleyfi deiliskipulag grenndarkynning landnotkun mannvirki stöðvun framkvæmda kæruheimild",
-      "url": "https://uua.is/urleits/uua2601008-bragagata/"
-    },
-    {
       "id": "https://uua.is/urleits/11277/",
       "caseNumber": "UUA2607003",
       "category": "urskurdur",
@@ -794,6 +806,18 @@
       "summary": "mál nr. UUA2607003, kæra á ákvörðun byggingarfulltrúans í Reykjavík frá 24. júní 2026 um að synja beiðni um beitingu þvingunarúrræða vegna hjólageymslu við mörk lóðar Laugavegs 178.",
       "tags": "umhverfisréttur úrskurður byggingarleyfi mannvirki þvingunarúrræði kæruheimild",
       "url": "https://uua.is/urleits/11277/"
+    },
+    {
+      "id": "https://uua.is/urleits/uua2601008-bragagata/",
+      "caseNumber": "UUA2601008",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-09-02T18:00:20.000Z",
+      "title": "UUA2601008 Bragagata",
+      "summary": "mál nr. UUA2601008, kæra á ákvörðun byggingarfulltrúans í Reykjavík frá 2. desember 2025 um að samþykkja umsókn um byggingarleyfi fyrir áðurgerðum breytingum á einbýlishúsi á lóð nr. 26a við Bragagötu.",
+      "tags": "umhverfisréttur úrskurður byggingarleyfi deiliskipulag grenndarkynning landnotkun mannvirki stöðvun framkvæmda kæruheimild",
+      "url": "https://uua.is/urleits/uua2601008-bragagata/"
     },
     {
       "id": "https://uua.is/urleits/uua2606010-sjokviaeldi-i-arnarfirdi/",
@@ -1166,30 +1190,6 @@
       "summary": "Mál nr. UUA2606008, kæra á ákvörðun bæjarstjórnar Vestmannaeyja frá 25. nóvember 2025 um að samþykkja tillögu að breytingu á Aðalskipulagi Vestmannaeyja 2015–2035 vegna landnotkunarreitana F-1, AT-4 og L-4 við Ofanleiti.",
       "tags": "umhverfisréttur úrskurður deiliskipulag aðalskipulag landnotkun mannvirki skipulagsmál",
       "url": "https://uua.is/urleits/uua2606008-ofanleiti/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2605013-lindargata/",
-      "caseNumber": "UUA2605013",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-16T18:00:08.000Z",
-      "title": "UUA2605013 Lindargata",
-      "summary": "Mál nr. UUA2605013, kæra á ákvörðun byggingarfulltrúans í Reykjavík frá 27. apríl 2026 um að fjarlægja skuli viðbyggingu sem reist hafi verið á baklóð 1. hæðar íbúða 0101 og 0102 að Lindargötu 12.",
-      "tags": "umhverfisréttur úrskurður mannvirki frestun réttaráhrifa kæruheimild",
-      "url": "https://uua.is/urleits/uua2605013-lindargata/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2606005-ofanleiti/",
-      "caseNumber": "UUA2606005",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-15T18:00:43.000Z",
-      "title": "UUA2606005 Ofanleiti",
-      "summary": "Mál nr. UUA2606005, kæra á ákvörðun bæjarstjórnar Vestmannaeyja frá 25. nóvember 2025 að samþykkja tillögu að deiliskipulagi athafnasvæðis við Ofanleiti og breytingu á deiliskipulagi frístundabyggðar við Ofanleitisveg.",
-      "tags": "umhverfisréttur úrskurður deiliskipulag aðalskipulag skipulagsmál",
-      "url": "https://uua.is/urleits/uua2606005-ofanleiti/"
     }
   ]
 }

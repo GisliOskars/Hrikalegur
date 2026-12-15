@@ -1,8 +1,25 @@
 {
   "source": "Samráðsgátt",
   "sourceUrl": "https://island.is/samradsgatt/api/rss",
-  "fetchedAt": "2026-12-12T23:29:02.663Z",
+  "fetchedAt": "2026-12-15T04:12:37.455Z",
   "items": [
+    {
+      "id": "https://island.is/samradsgatt/mal/4413",
+      "caseNumber": "266/2026",
+      "category": "samrad",
+      "type": "Til samráðs",
+      "source": "Samráðsgátt",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "deadline": "2027-01-04T23:59:59.000Z",
+      "title": "Frumvarp til laga um breytingu á lögum um vernd, friðun og veiðar á villtum fuglum og villtum spendýrum, nr. 64/1994",
+      "summary": "Frumvarpsdrögin varða stjórnunar- og verndaráætlanir fyrir villta dýrastofna, hreindýraveiðar, hlunnindaveiðar í háf, veiðikortagjöld og endurgreiðslu kostnaðar við minkaveiðar.",
+      "tags": "veiðar náttúruvernd loftslagsmál veiðar",
+      "url": "https://island.is/samradsgatt/mal/4413",
+      "relevant": true,
+      "status": "Til umsagnar",
+      "institution": "Umhverfis-, orku- og loftslagsráðuneytið",
+      "policyArea": "Umhverfismál"
+    },
     {
       "id": "https://island.is/samradsgatt/mal/4410",
       "caseNumber": "263/2026",
@@ -61,7 +78,7 @@
       "type": "Til samráðs",
       "source": "Samráðsgátt",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "deadline": "2026-12-15T23:59:59.000Z",
+      "deadline": "2026-12-17T23:59:59.000Z",
       "title": "Drög að frumvarpi um orkunýtni",
       "summary": "Umhverfis-, orku- og loftslagsráðuneytið kynnir til samráðs drög að frumvarpi til laga um orkunýtni til innleiðingar EES-gerða á sviði orkunýtni.",
       "tags": "orkumál loftslagsmál orkumál",
@@ -291,23 +308,6 @@
       "status": "Niðurstöður í vinnslu",
       "institution": "Félags- og húsnæðismálaráðuneytið",
       "policyArea": "Húsnæðis- og skipulagsmál"
-    },
-    {
-      "id": "https://island.is/samradsgatt/mal/4295",
-      "caseNumber": "148/2026",
-      "category": "samrad",
-      "type": "Til samráðs",
-      "source": "Samráðsgátt",
-      "publishedAt": "2026-08-12T00:00:00.000Z",
-      "deadline": "2026-09-09T23:59:59.000Z",
-      "title": "Breyting á reglugerð um menntun, réttindi og skyldur ljósmæðra og skilyrði til að hljóta starfsleyfi og sérfræðileyfi nr. 1089/2012",
-      "summary": "Lagðar eru til reglugerðarbreytingar sem nauðsynlegar eru vegna þeirrar þróunar sem orðið hefur á námi til starfsleyfis ljósmæðra og á tilskipun Evrópusambandsins um sama efni.",
-      "tags": "starfsleyfi starfsleyfi",
-      "url": "https://island.is/samradsgatt/mal/4295",
-      "relevant": true,
-      "status": "Niðurstöður í vinnslu",
-      "institution": "Heilbrigðisráðuneytið",
-      "policyArea": "Heilbrigðisþjónusta utan sjúkrahúsa"
     },
     {
       "id": "https://island.is/samradsgatt/mal/4278",
