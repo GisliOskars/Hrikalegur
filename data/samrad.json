@@ -1,8 +1,25 @@
 {
   "source": "Samráðsgátt",
   "sourceUrl": "https://island.is/samradsgatt/api/rss",
-  "fetchedAt": "2026-12-15T04:12:37.455Z",
+  "fetchedAt": "2026-12-16T03:18:20.582Z",
   "items": [
+    {
+      "id": "https://island.is/samradsgatt/mal/4392",
+      "caseNumber": "245/2026",
+      "category": "samrad",
+      "type": "Til samráðs",
+      "source": "Samráðsgátt",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "deadline": "2027-01-11T23:59:59.000Z",
+      "title": "Drög að reglugerð um móttöku úrgangs í höfnum",
+      "summary": "Drög að reglugerð um móttöku úrgangs frá skipum.",
+      "tags": "úrgangur loftslagsmál mengunarvarnir úrgangur",
+      "url": "https://island.is/samradsgatt/mal/4392",
+      "relevant": true,
+      "status": "Til umsagnar",
+      "institution": "Umhverfis-, orku- og loftslagsráðuneytið",
+      "policyArea": "Umhverfismál"
+    },
     {
       "id": "https://island.is/samradsgatt/mal/4413",
       "caseNumber": "266/2026",

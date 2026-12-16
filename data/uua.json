@@ -1,8 +1,44 @@
 {
   "source": "UUA",
   "sourceUrl": "https://uua.is/feed/",
-  "fetchedAt": "2026-12-15T04:12:34.108Z",
+  "fetchedAt": "2026-12-16T03:18:18.086Z",
   "items": [
+    {
+      "id": "https://uua.is/urleits/uua2611014-eystri-loftsstadir/",
+      "caseNumber": "UUA2611014",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-12-15T18:00:30.000Z",
+      "title": "UUA2611014 Eystri-Loftsstaðir",
+      "summary": "Mál nr. UUA2611014, kæra á ákvörðun Umhverfis- og tæknisviðs Uppsveita bs. frá 6. nóvember 2026 um að neita um losun á rotþró.",
+      "tags": "umhverfisréttur úrskurður mengunarvarnir fráveita kæruheimild",
+      "url": "https://uua.is/urleits/uua2611014-eystri-loftsstadir/"
+    },
+    {
+      "id": "https://uua.is/urleits/uua2612010-nonsmari/",
+      "caseNumber": "UUA2612010",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-12-15T18:00:19.000Z",
+      "title": "UUA2612010 Nónsmári",
+      "summary": "Mál nr. UUA2612010, kæra á ákvörðun starfsmanns Kópavogsbæjar um að synja kröfu um endurupptöku og afturköllun ákvarðana byggingarfulltrúa um samþykkt aðaluppdrátta og útgáfu byggingarleyfis.",
+      "tags": "umhverfisréttur úrskurður byggingarleyfi mannvirki kæruheimild",
+      "url": "https://uua.is/urleits/uua2612010-nonsmari/"
+    },
+    {
+      "id": "https://uua.is/urleits/uua2612002-nonsmari/",
+      "caseNumber": "UUA2612002",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-12-15T18:00:09.000Z",
+      "title": "UUA2612002 Nónsmári",
+      "summary": "Mál nr. UUA2612002, kæra á ákvörðun byggingarfulltrúa Kópavogsbæjar frá 25. september 2026 um að samþykkja byggingaráform og gefa út byggingarleyfi fyrir þriðju hæð og þaksvölum á fjölbýlishúsi nr. 9 á lóð Nónsmára 9–15 í…",
+      "tags": "umhverfisréttur úrskurður byggingarleyfi mannvirki stöðvun framkvæmda frestun réttaráhrifa kæruheimild",
+      "url": "https://uua.is/urleits/uua2612002-nonsmari/"
+    },
     {
       "id": "https://uua.is/urleits/uua2609005-gauksstadir-2/",
       "caseNumber": "UUA2609005",
@@ -1154,42 +1190,6 @@
       "summary": "mál nr. UUA2602014, kæra á ákvörðun Skipulagsstofnunar frá 4. júlí 2025 um að veiting Austurkvíslar Þjórsárkvísla í fyrri farveg skuli ekki háð mati á umhverfisáhrifum.",
       "tags": "umhverfisréttur úrskurður framkvæmdaleyfi deiliskipulag náttúruvernd mat á umhverfisáhrifum loftslagsmál líffræðileg fjölbreytni landnotkun mannvirki mengunarvarnir starfsleyfi veiðar virkjunarkostur orkumál kæruheimild",
       "url": "https://uua.is/urleits/uua2602014-thjorsarkvisl/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2603007-budafossvegur/",
-      "caseNumber": "UUA2603007",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-23T20:00:14.000Z",
-      "title": "UUA2603007 Búðafossvegur",
-      "summary": "mál nr. UUA2603007, kæra á ákvörðun Skipulagsstofnunar frá 2. febrúar 2026 um að gerð Búðafossvegar skuli ekki háð mati á umhverfisáhrifum.",
-      "tags": "umhverfisréttur úrskurður framkvæmdaleyfi deiliskipulag aðalskipulag náttúruvernd mat á umhverfisáhrifum landnotkun skógrækt mannvirki skipulagsmál efnistaka mengunarvarnir starfsleyfi veiðar vegagerð orkumál kæruheimild",
-      "url": "https://uua.is/urleits/uua2603007-budafossvegur/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2604002-grensasvegur-2/",
-      "caseNumber": "UUA2604002",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-23T18:00:28.000Z",
-      "title": "UUA2604002 Grensásvegur",
-      "summary": "mál nr. UUA2604002, kæra á ákvörðun byggingarfulltrúans í Reykjavík frá 31. mars 2026 um að samþykkja umsókn um byggingarleyfi til að innrétta veitinga",
-      "tags": "umhverfisréttur úrskurður byggingarleyfi framkvæmdaleyfi deiliskipulag aðalskipulag grenndarkynning landnotkun mannvirki skipulagsmál mengunarvarnir starfsleyfi kæruheimild",
-      "url": "https://uua.is/urleits/uua2604002-grensasvegur-2/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2606008-ofanleiti/",
-      "caseNumber": "UUA2606008",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-16T18:00:10.000Z",
-      "title": "UUA2606008 Ofanleiti",
-      "summary": "Mál nr. UUA2606008, kæra á ákvörðun bæjarstjórnar Vestmannaeyja frá 25. nóvember 2025 um að samþykkja tillögu að breytingu á Aðalskipulagi Vestmannaeyja 2015–2035 vegna landnotkunarreitana F-1, AT-4 og L-4 við Ofanleiti.",
-      "tags": "umhverfisréttur úrskurður deiliskipulag aðalskipulag landnotkun mannvirki skipulagsmál",
-      "url": "https://uua.is/urleits/uua2606008-ofanleiti/"
     }
   ]
 }
