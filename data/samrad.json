@@ -1,7 +1,7 @@
 {
   "source": "Samráðsgátt",
   "sourceUrl": "https://island.is/samradsgatt/api/rss",
-  "fetchedAt": "2026-12-16T03:18:20.582Z",
+  "fetchedAt": "2026-12-18T14:29:36.891Z",
   "items": [
     {
       "id": "https://island.is/samradsgatt/mal/4392",
@@ -101,7 +101,7 @@
       "tags": "orkumál loftslagsmál orkumál",
       "url": "https://island.is/samradsgatt/mal/4394",
       "relevant": true,
-      "status": "Til umsagnar",
+      "status": "Niðurstöður í vinnslu",
       "institution": "Umhverfis-, orku- og loftslagsráðuneytið",
       "policyArea": "Orkumál"
     },

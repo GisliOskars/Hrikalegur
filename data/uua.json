@@ -1,8 +1,32 @@
 {
   "source": "UUA",
   "sourceUrl": "https://uua.is/feed/",
-  "fetchedAt": "2026-12-16T03:18:18.086Z",
+  "fetchedAt": "2026-12-18T14:29:33.814Z",
   "items": [
+    {
+      "id": "https://uua.is/urleits/uua2609019-dimmuhvarf/",
+      "caseNumber": "UUA2609019",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-12-17T18:00:42.000Z",
+      "title": "UUA2609019 Dimmuhvarf",
+      "summary": "mál nr. UUA2609019, kæra á ákvörðun skipulagsfulltrúa Kópavogsbæjar frá 25. ágúst 2026 um að afgreiða neikvætt erindi kæranda um að rífa hús á lóðinni Dimmuhvarfi 10 í Kópavogi og reisa þar einbýlishús og hesthús.",
+      "tags": "umhverfisréttur úrskurður byggingarleyfi deiliskipulag aðalskipulag landnotkun mannvirki",
+      "url": "https://uua.is/urleits/uua2609019-dimmuhvarf/"
+    },
+    {
+      "id": "https://uua.is/urleits/uua2609012-grund-2/",
+      "caseNumber": "UUA2609012",
+      "category": "urskurdur",
+      "type": "Úrskurður",
+      "source": "UUA",
+      "publishedAt": "2026-12-17T18:00:30.000Z",
+      "title": "UUA2609012 Grund",
+      "summary": "mál nr. UUA2609012, kæra á ákvörðun bæjarráðs Garðabæjar frá 1. september 2026 að samþykkja útgáfu byggingarleyfis fyrir breyttri notkun atvinnuhúsnæðis á spildu A úr landi Grundar á Álftanesi vegna reksturs veislusalar til…",
+      "tags": "umhverfisréttur úrskurður byggingarleyfi framkvæmdaleyfi deiliskipulag aðalskipulag grenndarkynning landnotkun mannvirki",
+      "url": "https://uua.is/urleits/uua2609012-grund-2/"
+    },
     {
       "id": "https://uua.is/urleits/uua2611014-eystri-loftsstadir/",
       "caseNumber": "UUA2611014",
@@ -1166,30 +1190,6 @@
       "summary": "Mál nr. UUA2606004, kæra á ákvörðun heilbrigðisnefndar Suðurnesja frá 5. maí 2026 um að leggja dagsektir á Premium of Iceland ehf. þar til starfsemi félagsins að Brekkustíg 22–24 í Reykjanesbæ hafi verið stöðvuð.",
       "tags": "umhverfisréttur úrskurður deiliskipulag aðalskipulag mengunarvarnir þvingunarúrræði stöðvun framkvæmda frestun réttaráhrifa",
       "url": "https://uua.is/urleits/uua2606004-brekkustigur/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2603013-bjarkargrund/",
-      "caseNumber": "UUA2603013",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-29T18:00:25.000Z",
-      "title": "UUA2603013 Bjarkargrund",
-      "summary": "mál nr. UUA2603013, kæra á ákvörðun skipulags- og umhverfisráðs Akraneskaupstaðar frá 16. febrúar 2026 um að synja beiðni um að veita megi byggingarleyfi án deiliskipulagsgerðar fyrir stækkun húss á lóð Bjarkargrundar 26.",
-      "tags": "umhverfisréttur úrskurður byggingarleyfi framkvæmdaleyfi deiliskipulag aðalskipulag grenndarkynning landnotkun mannvirki skipulagsmál",
-      "url": "https://uua.is/urleits/uua2603013-bjarkargrund/"
-    },
-    {
-      "id": "https://uua.is/urleits/uua2602014-thjorsarkvisl/",
-      "caseNumber": "UUA2602014",
-      "category": "urskurdur",
-      "type": "Úrskurður",
-      "source": "UUA",
-      "publishedAt": "2026-06-23T20:00:20.000Z",
-      "title": "UUA2602014 Þjórsárkvísl",
-      "summary": "mál nr. UUA2602014, kæra á ákvörðun Skipulagsstofnunar frá 4. júlí 2025 um að veiting Austurkvíslar Þjórsárkvísla í fyrri farveg skuli ekki háð mati á umhverfisáhrifum.",
-      "tags": "umhverfisréttur úrskurður framkvæmdaleyfi deiliskipulag náttúruvernd mat á umhverfisáhrifum loftslagsmál líffræðileg fjölbreytni landnotkun mannvirki mengunarvarnir starfsleyfi veiðar virkjunarkostur orkumál kæruheimild",
-      "url": "https://uua.is/urleits/uua2602014-thjorsarkvisl/"
     }
   ]
 }
